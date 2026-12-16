@@ -1,22 +1,15 @@
-"""
-NovaPress AI
-News Hunter Module
-Day 7
-"""
+"""Compatibility wrapper around the normalized collector."""
+
+from __future__ import annotations
+
+from typing import Any
 
 from agents.collector import collect_news
 
 
-def run_news_hunter():
-    print("🚀 NovaPress AI - News Hunter Started")
-
-    news = collect_news()
-
-    if not news:
-        print("❌ No news found.")
-        return []
-
-    print(f"✅ {len(news)} news collected.")
+def run_news_hunter(**kwargs: Any) -> list[dict[str, Any]]:
+    news = collect_news(**kwargs)
+    print(f"Collected {len(news)} news articles.")
     return news
 
 

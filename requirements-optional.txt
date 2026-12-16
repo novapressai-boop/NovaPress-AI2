@@ -1,0 +1,4 @@
+# Optional LLM drafting only.  Install this and set GEMINI_API_KEY in your
+# environment if you choose to enable Gemini; the deterministic free mode
+# does not need it.
+google-genai

@@ -1,8 +1,14 @@
 [
   {
+    "attribution_template": "Source: TechCrunch",
+    "category": "Technology",
+    "country_scope": "international",
+    "domain": "techcrunch.com",
+    "language": "en",
     "name": "TechCrunch",
     "rss": "https://techcrunch.com/feed/",
-    "category": "Technology",
-    "language": "en"
+    "source_id": "techcrunch",
+    "status": "active",
+    "trust_tier": 2
   }
 ]

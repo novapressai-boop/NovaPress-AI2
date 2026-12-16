@@ -1,5 +1,8 @@
+# Core free/default mode uses the Python standard library.
+# These existing packages are used opportunistically when installed
+# (feed parsing, HTTP fetching, HTML/date handling), but the offline
+# demo and tests do not require network access or an API key.
 feedparser
 requests
 beautifulsoup4
-lxml
 python-dateutil

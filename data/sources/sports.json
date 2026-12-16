@@ -1,8 +1,14 @@
 [
   {
+    "attribution_template": "Source: BBC Sport",
+    "category": "Sports",
+    "country_scope": "international",
+    "domain": "bbc.com",
+    "language": "en",
     "name": "BBC Sport",
     "rss": "https://feeds.bbci.co.uk/sport/rss.xml",
-    "category": "Sports",
-    "language": "en"
+    "source_id": "bbc-sport",
+    "status": "active",
+    "trust_tier": 1
   }
 ]
