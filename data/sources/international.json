@@ -1,8 +1,14 @@
 [
   {
+    "attribution_template": "Source: BBC News",
+    "category": "International",
+    "country_scope": "international",
+    "domain": "bbc.com",
+    "language": "en",
     "name": "BBC News",
     "rss": "https://feeds.bbci.co.uk/news/rss.xml",
-    "category": "International",
-    "language": "en"
+    "source_id": "bbc-news",
+    "status": "active",
+    "trust_tier": 1
   }
 ]

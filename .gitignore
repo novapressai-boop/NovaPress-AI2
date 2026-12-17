@@ -1,5 +1,17 @@
 __pycache__/
 *.pyc
+.pytest_cache/
+.venv/
+venv/
 .env
+.env.*
+!.env.example
 .vscode/
 .idea/
+.DS_Store
+*.log
+
+# Generated pipeline state/output.  Demo fixtures under data/demo are tracked.
+data/output/*
+!data/output/.gitkeep
+data/state/

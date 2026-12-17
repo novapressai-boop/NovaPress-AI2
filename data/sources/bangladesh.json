@@ -1,8 +1,14 @@
 [
   {
+    "attribution_template": "Source: BBC Bangla",
+    "category": "Bangladesh",
+    "country_scope": "Bangladesh",
+    "domain": "bbc.com",
+    "language": "bn",
     "name": "BBC Bangla",
     "rss": "https://feeds.bbci.co.uk/bengali/rss.xml",
-    "category": "Bangladesh",
-    "language": "bn"
+    "source_id": "bbc-bangla",
+    "status": "active",
+    "trust_tier": 1
   }
 ]
